@@ -1,5 +1,5 @@
 # RouteSettingsFragment
-The RouteSettings is a fragment that is a part of IntroActivity
+The RouteSettings is a fragment that is a part of IntroActivity.
 The RouteSettings contains the functionality to get and store user preferences, these preferences will be used to generate routes. The preferences are saved and will stay the same after restarting the app.
 
 The 'setButtons()' method provides functionality to the add and substract buttons for the distance or time value.
