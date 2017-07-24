@@ -1,3 +1,3 @@
 ## calculateDistanceBounds
 
-The received distance is now in metres en gets divided by 1000.
+The received distance is now in metres and gets divided by 1000.
