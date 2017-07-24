@@ -5,8 +5,7 @@
 		* [RouteSettingsFragment](https://github.com/oSoc17/lopeningent_android/wiki/RouteSettingsFragment)
 
 * Changes to existing structure
-
-
+	* [RouteProvider](https://github.com/oSoc17/lopeningent_android/wiki/RouteProvider)     
 
 
 
