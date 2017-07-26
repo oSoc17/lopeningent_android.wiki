@@ -1,4 +1,4 @@
-## Usage
+# Usage
 
 Under the `mobile/src/main/java/res/values/strings.xml` folder you will find two `strings` resource files. These files contain <string> tags and are identified by a `name`.
 
