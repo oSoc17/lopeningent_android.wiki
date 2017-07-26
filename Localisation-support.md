@@ -14,7 +14,7 @@ Layout resources and other files and classes use these string resources by refer
 
 The @string references to the string resource file and the "preferences" references to the "name" that identifies a string tag.
 
-Back in the string resource folder you will find another string resource file but here, the strings value is in Dutch:
+Back in the string resource folder you will find another string resource file but here, the string values are in Dutch:
 
  `<string name="preferences">Voorkeuren: </string>`
 
