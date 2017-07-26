@@ -11,8 +11,17 @@ android:key="pref_key_dynamic_heart_routing_on_off"
            android:summaryOff="@string/pref_summary_off_dynamic_routing_on_off"
            android:summaryOn="@string/pref_summary_on_dynamic_routing_on_off"
            android:textAppearance="?android:attr/textAppearanceSmall"
-           android:defaultValue="true"/>```
+           android:defaultValue="true"/>
+```
 
 In the first line you see it's a reference of the class `CustomCbPref` and that the class is located in the CustomSettings folder.
 
+# How to save these settings
+This layout uses a technique called [PreferenceScreen](https://developer.android.com/reference/android/preference/PreferenceScreen.html) 
+
+These settings are stored **automatically**. The reference string it uses to store these settings is the "key" attribute of the elements.
+
+The previous example shows a key attribute:
+
+android:key="pref_key_avgspeed_routing_on_off"
 (to be continued later)
