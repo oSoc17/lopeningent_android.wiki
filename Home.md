@@ -3,6 +3,8 @@
 * New classes/files
 	* [RouteSettingsFragment](https://github.com/oSoc17/lopeningent_android/wiki/RouteSettingsFragment)
 	* [ServerStorage](https://github.com/oSoc17/lopeningent_android/wiki/ServerStorage)
+	* [Localisation support](https://github.com/oSoc17/lopeningent_android/wiki/Localisation-support)
+
 
 * Changes to existing structure
 	* [RouteProvider](https://github.com/oSoc17/lopeningent_android/wiki/RouteProvider)
