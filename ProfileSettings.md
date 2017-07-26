@@ -30,4 +30,4 @@ The previous example shows a key attribute:
 To get these preferences you need to make an variable of `SharedPreferences`.
 
 You can find more information on how to receive stored preferences [here](https://github.com/oSoc17/lopeningent_android/wiki/RouteSettingsFragment
-(to be continued later)
+
