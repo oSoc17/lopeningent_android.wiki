@@ -10,9 +10,7 @@
 	* [RouteProvider](https://github.com/oSoc17/lopeningent_android/wiki/RouteProvider)
 	* [RouteEngine](https://github.com/oSoc17/lopeningent_android/wiki/RouteEngine)
 	* [WhileRunningFragment](https://github.com/oSoc17/lopeningent_android/wiki/WhileRunningFragment)
-
-
-
+	* [ProfileSettings](https://github.com/oSoc17/lopeningent_android/wiki/ProfileSettings)
 
 
 
