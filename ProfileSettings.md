@@ -29,5 +29,5 @@ The previous example shows a key attribute:
 
 To receive these preferences you need to make an variable of `SharedPreferences`.
 
-You can find more information on how to receive stored preferences [here](https://github.com/oSoc17/lopeningent_android/wiki/RouteSettingsFragment
+You can find more information on how to receive stored preferences [here](https://github.com/oSoc17/lopeningent_android/wiki/RouteSettingsFragment).
 
