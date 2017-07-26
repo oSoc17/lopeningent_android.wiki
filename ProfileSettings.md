@@ -19,9 +19,15 @@ In the first line you see it's a reference of the class `CustomCbPref` and that 
 # How to save these settings
 This layout uses a technique called [PreferenceScreen](https://developer.android.com/reference/android/preference/PreferenceScreen.html) 
 
-These settings are stored **automatically**. The reference string it uses to store these settings is the "key" attribute of the elements.
+These settings are stored **automatically**. The reference string it uses to store these settings is the "key" attribute of the element.
 
 The previous example shows a key attribute:
 
-android:key="pref_key_avgspeed_routing_on_off"
+`android:key="pref_key_avgspeed_routing_on_off"`
+
+# How to get these preferences?
+
+To get these preferences you need to make an variable of `SharedPreferences`.
+
+You can find more information on how to receive stored preferences [here](https://github.com/oSoc17/lopeningent_android/wiki/RouteSettingsFragment
 (to be continued later)
