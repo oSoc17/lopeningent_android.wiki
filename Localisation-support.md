@@ -1,6 +1,6 @@
 # Usage
 
-Under the `mobile/src/main/java/res/values/strings.xml` folder you will find two `strings` resource files. These files contain <string> tags and are identified by a `name`.
+Under the `mobile/src/main/java/res/values/strings.xml` folder you will find a `strings` resource file. This file contains <string> tags and are identified by a `name`. To have support for other languages another folder needs to be created `mobile/src/main/java/res/values-b+ln+cn/strings.xml` where 'ln' is the language code and 'cn' is the country code. So for Belgium and Dutch it looks like this: '.../values-b+nl+BE/strings.xml'. If someone wants to add support for different languages they can do this using this syntax.
 
 **Here is an example:**
 
