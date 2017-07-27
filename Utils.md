@@ -8,4 +8,4 @@ We added a method  `PostRequest()` to handle make a generic way of communicating
 
 ## Uses
 
-This static method is used in the `RatingTransmitter`, the `ServerStorage`, the `RouteProvider`, the `GuiController` and the `PreRunningFragment` class.
+This static method is used in the `RatingTransmitter`, the `ServerStorage`, the `RouteProvider`, the [`GuiController`](https://github.com/oSoc17/lopeningent_android/wiki/Dynamic-POI-tags) and the `PreRunningFragment` class.
