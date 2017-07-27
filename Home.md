@@ -4,6 +4,7 @@
 	* [RouteSettingsFragment](https://github.com/oSoc17/lopeningent_android/wiki/RouteSettingsFragment)
 	* [ServerStorage](https://github.com/oSoc17/lopeningent_android/wiki/ServerStorage)
 	* [Localisation support](https://github.com/oSoc17/lopeningent_android/wiki/Localisation-support)
+	* [Utils](https://github.com/oSoc17/lopeningent_android/wiki/Utils)
 
 
 * Changes to existing structure
@@ -11,6 +12,10 @@
 	* [RouteEngine](https://github.com/oSoc17/lopeningent_android/wiki/RouteEngine)
 	* [WhileRunningFragment](https://github.com/oSoc17/lopeningent_android/wiki/WhileRunningFragment)
 	* [ProfileSettings](https://github.com/oSoc17/lopeningent_android/wiki/ProfileSettings)
+	* [Audio](https://github.com/oSoc17/lopeningent_android/wiki/Audio)
+
+	
+
 
 
 
