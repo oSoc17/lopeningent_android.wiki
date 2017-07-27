@@ -5,6 +5,7 @@
 	* [ServerStorage](https://github.com/oSoc17/lopeningent_android/wiki/ServerStorage)
 	* [Localisation support](https://github.com/oSoc17/lopeningent_android/wiki/Localisation-support)
 	* [Utils](https://github.com/oSoc17/lopeningent_android/wiki/Utils)
+	* [Dynamic POI tags](https://github.com/oSoc17/lopeningent_android/wiki/Dynamic-POI-tags)
 
 
 * Changes to existing structure
