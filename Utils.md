@@ -1,6 +1,6 @@
 # Description
 
-The Utils class was an existing part of the android project. This class contains various methods that are used through the project.
+The Utils class was an existing part of the android project. This class contains various methods that are used throughout the project.
 
 # Changes
 
